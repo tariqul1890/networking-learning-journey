@@ -1,4 +1,4 @@
-# networking-learning-journey
+# Networking-learning-journey
 My 12-month journey learning Networking, Linux, Python and Cybersecurity.
 
 Welcome to my 12-month learning journey!
